@@ -1,0 +1,21 @@
+{
+  "about": {
+    "heading": "About Me",
+    "description": "I'm a frontend developer focused on crafting clean, accessible, and interactive web apps. I enjoy turning complex ideas into simple, beautiful interfaces.",
+    "facts": {
+      "experience": { "label": "Experience", "value": "2+ years" },
+      "projects": { "label": "Projects", "value": "10+" },
+      "openSource": { "label": "Open Source", "value": "Contributor" },
+      "available": { "label": "Available", "value": "Freelance" }
+    },
+    "loves": {
+      "heading": "What I love",
+      "description": "Design systems, smooth micro-interactions, performance, and delightful UX. I iterate fast and keep things maintainable.",
+      "items": [
+        "Building with React + Tailwind",
+        "Animating with Framer Motion",
+        "Designing in Figma"
+      ]
+    }
+  }
+}
